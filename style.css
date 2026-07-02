@@ -84,8 +84,31 @@ h2 {
 }
 
 .summary p {
-  margin: 0;
+  margin: 0 0 0.85rem;
   color: var(--text);
+}
+
+.summary p:last-of-type {
+  margin-bottom: 0;
+}
+
+.competencies-label {
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 0.5rem !important;
+}
+
+.competencies {
+  margin: 0;
+  padding-left: 1.15rem;
+  columns: 2;
+  column-gap: 2rem;
+}
+
+.competencies li {
+  font-size: 0.94rem;
+  margin-bottom: 0.5rem;
+  break-inside: avoid;
 }
 
 /* Areas of expertise */
@@ -165,8 +188,9 @@ h2 {
   margin-bottom: 0;
 }
 
-/* Education */
-.edu-list {
+/* Education & Certifications */
+.edu-list,
+.cert-list {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -174,7 +198,8 @@ h2 {
   gap: 0.9rem;
 }
 
-.edu-list li {
+.edu-list li,
+.cert-list li {
   background: #fff;
   border: 1px solid var(--border);
   border-radius: 10px;
